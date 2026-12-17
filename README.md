@@ -3,7 +3,20 @@ This was an archived project from around June 2024, found in my OneDrive. Images
 
 The project is essentially bogosort applied to keyboard layouts. It randomizes the layout, counts same-finger bigrams, and records the layout if the count has reduced compared to the current best (lowest) score.
 
-Note: throughout this document, "SFB" will be used to refer to same-finger bigrams, which are pairs of letters that are typed using the same finger two times in a row.
+# Other Notes
+
+Throughout this document, "SFB" will be used to refer to same-finger bigrams, which are pairs of letters that are typed using the same finger two times in a row.
+
+There is a folder named "old layouts" which holds output files from past runs. They will have to be moved from "runnable py files" to this folder manually if you want future runs saved there. There are two types of files stored here:
+- "best_score.txt" stores a number, which is the current lowest SFB count for that run.
+- "layouts.txt" will store the layouts that previously held the lowest SFB count within that run.
+
+# How to Use
+
+There are three runnable files stored in "runnable py files":
+- "(main) layout SFB analyzer with dictionary.py": it will randomly generate keyboard layouts and test them, without needing input. (this is the main keyboard layout bogosort option)
+- "layout SFB analyzer with dictionary (input and oneshot).py": You will enter your own keyboard layout, and it will test that layout.
+- "(old, non-dict) layout SFB analyzer.py": an old version of the layout SFB analyzer, which uses the corpus itself. (it was created before the bigram frequency dictionary was made)
 
 # Quick Start Guide
 
@@ -37,17 +50,6 @@ Number assignment is arbitrary because for this program, it will not affect SFB 
 7. Right index
 8. Right middle
 9. Right pinky
-
-# How to Use
-
-Alongside the runnable files stored in "runnable py files", there are also two old .txt files named "best_score.txt" and "layouts.txt", which serve as an example of what outputs will look like.
-- "best_score.txt" stores a number, which is the current lowest SFB count.
-- "layouts.txt" will store the layouts that previously held the lowest SFB count.
-
-There are three runnable files:
-- "(main) layout SFB analyzer with dictionary.py": it will randomly generate keyboard layouts and test them, without needing input. (this is the main keyboard layout bogosort option)
-- "layout SFB analyzer with dictionary (input and oneshot).py": You will enter your own keyboard layout, and it will test that layout.
-- "(old, non-dict) layout SFB analyzer.py": an old version of the layout SFB analyzer, which uses the corpus itself. (it was created before the bigram frequency dictionary was made)
 
 # Missing features
 
