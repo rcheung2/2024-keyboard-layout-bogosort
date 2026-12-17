@@ -1,11 +1,11 @@
 # 2024-keyboard-layout-bogosort
-This was an archived project from around June 2024, found in my OneDrive. Images of various File Explorer windows were added to show date modified timestamps.
+This was an archived project from around June 2024, found in my OneDrive. Images of various File Explorer windows were added under "archive-time-notes" to show date modified timestamps.
 
 The project is essentially bogosort applied to keyboard layouts. It randomizes the layout, counts same-finger bigrams, and records the layout if the count has reduced compared to the current best (lowest) score.
 
 # How to use
 
-TBD
+Runnable files are stored in "runnable py files".
 
 # How it works
 
