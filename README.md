@@ -20,8 +20,11 @@ The following line within the code contains the fingerlist:
 ```fingerlist = [1, 2, 3, 4, 4, 7, 7, 8, 9, 1, 2, 3, 4, 4, 7, 7, 8, 9, 10, 1, 2, 5, 5, 5, 7, 7]```
 
 To make the program simpler at the time it was made, the fingerlist assumes a Colemak-shaped layout. The layout would look like this when arranged similarly to a keyboard:
+
 [ 1][ 2][ 3][ 4][ 4][ 7][ 7][ 8][ 9]
+
  [ 1][ 2][ 3][ 4][ 4][ 7][ 7][ 8][ 9][10]
+ 
   [ 1][ 2][ 5][ 5][ 5][ 7][ 7]
 
 Number assignment is arbitrary because for this program, it will not affect SFB counts. The fingerlist I made for this uses these assignments:
