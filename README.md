@@ -40,7 +40,15 @@ To make the program simpler at the time it was made, the fingerlist assumes a Co
  
   [ 1][ 2][ 5][ 5][ 5][ 7][ 7]
 
-You can add line breaks at specific positions within the list to make it easier to edit.
+You can add line breaks at specific positions within the list to make it easier to edit. Afterwards, the line will look like this:
+
+```
+fingerlist = [
+1, 2, 3, 4, 4, 7, 7, 8, 9,
+1, 2, 3, 4, 4, 7, 7, 8, 9, 10,
+1, 2, 5, 5, 5, 7, 7
+]
+```
 
 Number assignment is arbitrary because for this program, it will not affect SFB counts. The fingerlist I made for this uses these assignments:
 1. Left pinky
