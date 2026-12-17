@@ -51,9 +51,10 @@ Number assignment is arbitrary because for this program, it will not affect SFB 
 8. Right middle
 9. Right pinky
 
-# Missing features
+# Missing features that were identified
 
 1. A non-bogosort keyboard layout optimization algorithm
 2. More complicated metrics than just SFB counts on the entire corpus
 3. Handling punctuation
 4. Being able to use keyboard layouts that are not Colemak-shaped
+5. An easier way to input the fingerlist without having to edit the .py file directly
