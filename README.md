@@ -9,7 +9,7 @@ Note: throughout this document, "SFB" will be used to refer to same-finger bigra
 
 0. Download and extract the .zip file of this repository.
 1. Open the folder "runnable py files"
-2. Open "layout SFB analyzer with dictionary.py" in a text editor.
+2. Open "(main) layout SFB analyzer with dictionary.py" in a text editor.
 3. Modify the "fingerlist" on line 55 if desired. (More details under the "Fingerlist Notes" section)
 4. Run the Python script as long as desired. It should keep finding keyboard layouts with lower SFB counts over time, but the chance of an improvement for each attempt decreases the longer it runs.
 
@@ -45,7 +45,7 @@ Alongside the runnable files stored in "runnable py files", there are also two o
 - "layouts.txt" will store the layouts that previously held the lowest SFB count.
 
 There are three runnable files:
-- "layout SFB analyzer with dictionary.py": it will randomly generate keyboard layouts and test them, without needing input. (this is the main keyboard layout bogosort option)
+- "(main) layout SFB analyzer with dictionary.py": it will randomly generate keyboard layouts and test them, without needing input. (this is the main keyboard layout bogosort option)
 - "layout SFB analyzer with dictionary (input and oneshot).py": You will enter your own keyboard layout, and it will test that layout.
 - "(old, non-dict) layout SFB analyzer.py": an old version of the layout SFB analyzer, which uses the corpus itself. (it was created before the bigram frequency dictionary was made)
 
