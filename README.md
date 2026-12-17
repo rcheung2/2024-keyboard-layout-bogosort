@@ -13,7 +13,7 @@ There is a folder named "old layouts" which holds output files from past runs. T
 
 # How to Use
 
-There are four runnable files stored in "runnable py files":
+There are three runnable files stored in "runnable py files":
 - "(main) layout SFB analyzer with dictionary.py": it will randomly generate keyboard layouts and test them, without needing input. (this is the main keyboard layout bogosort option)
 - "layout SFB analyzer with dictionary (input and oneshot).py": You will enter your own keyboard layout, and it will test that layout.
 - "(old, non-dict) layout SFB analyzer.py": an old version of the layout SFB analyzer, which uses the corpus itself, which in this case is the monkeytype english 5k list. (it was created before the bigram frequency dictionary was made)
@@ -50,7 +50,7 @@ fingerlist = [
 ]
 ```
 
-Number assignment is arbitrary because for this program, it will not affect SFB counts. The fingerlist I made for this uses these assignments:
+The way you would assign numbers to fingers is arbitrary because for this program, it will not affect SFB counts. The fingerlist I made for this uses these assignments:
 1. Left pinky
 2. Left ring
 3. Left middle
@@ -68,3 +68,7 @@ Number assignment is arbitrary because for this program, it will not affect SFB 
 3. Handling punctuation
 4. Being able to use keyboard layouts that are not Colemak-shaped
 5. An easier way to input the fingerlist without having to edit the .py file directly
+
+# Motivation
+
+This was more of a fun theoretical exercise than an attempt at finding a practical keyboard layout. I find that impromptu typing tests on other people's computers tend to use QWERTY, and public computers (such as work, school, library, etc.) need it as well, at least for password entry. For my personal case, improving technique (lower tension, better accuracy, alternative fingerings, etc.) with QWERTY benefits those situations more and takes less time than maintaining QWERTY alongside another layout. I have also found that using the left thumb for various keys on the QWERTY bottom row, along with the "D" key occasionally, improves efficiency enough for practical purposes along with alternative fingerings. I have not yet found an alternate layout that puts letters on the top row to accommodate a similar hand position since they tend to prefer the home row. For other people with different priorities, alternate layouts may be easier to learn and have ergonomic benefits, without as many complications from learning alternative fingerings.
