@@ -16,7 +16,7 @@ There is a folder named "old layouts" which holds output files from past runs. T
 There are four runnable files stored in "runnable py files":
 - "(main) layout SFB analyzer with dictionary.py": it will randomly generate keyboard layouts and test them, without needing input. (this is the main keyboard layout bogosort option)
 - "layout SFB analyzer with dictionary (input and oneshot).py": You will enter your own keyboard layout, and it will test that layout.
-- "(old, non-dict) layout SFB analyzer.py": an old version of the layout SFB analyzer, which uses the corpus itself. (it was created before the bigram frequency dictionary was made)
+- "(old, non-dict) layout SFB analyzer.py": an old version of the layout SFB analyzer, which uses the corpus itself, which in this case is the monkeytype english 5k list. (it was created before the bigram frequency dictionary was made)
 
 # Quick Start Guide
 
