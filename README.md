@@ -13,7 +13,7 @@ There is a folder named "old layouts" which holds output files from past runs. T
 
 # How to Use
 
-There are three runnable files stored in "runnable py files":
+There are four runnable files stored in "runnable py files":
 - "(main) layout SFB analyzer with dictionary.py": it will randomly generate keyboard layouts and test them, without needing input. (this is the main keyboard layout bogosort option)
 - "layout SFB analyzer with dictionary (input and oneshot).py": You will enter your own keyboard layout, and it will test that layout.
 - "(old, non-dict) layout SFB analyzer.py": an old version of the layout SFB analyzer, which uses the corpus itself. (it was created before the bigram frequency dictionary was made)
@@ -39,6 +39,8 @@ To make the program simpler at the time it was made, the fingerlist assumes a Co
  [ 1][ 2][ 3][ 4][ 4][ 7][ 7][ 8][ 9][10]
  
   [ 1][ 2][ 5][ 5][ 5][ 7][ 7]
+
+You can add line breaks at specific positions within the list to make it easier to edit.
 
 Number assignment is arbitrary because for this program, it will not affect SFB counts. The fingerlist I made for this uses these assignments:
 1. Left pinky
