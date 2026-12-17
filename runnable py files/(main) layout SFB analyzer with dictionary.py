@@ -17,8 +17,11 @@ def update_score(text):
         print(text, file=f)
 
 def read_score():
-    with open("best_score.txt", "r") as f:
-        number = int(f.read())
+    try:
+        with open("best_score.txt", "r") as f:
+            number = int(f.read())
+    except:
+        return 9999
     return number
 
 def layout_export():
