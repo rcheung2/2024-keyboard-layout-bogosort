@@ -69,7 +69,7 @@ The way you would assign numbers to fingers is arbitrary because for this progra
 4. An easier way to input the fingerlist without having to edit the .py file directly
 5. Being able to use keyboard layouts that are not Colemak-shaped
 
-Note: QWERTY-shaped layouts are somewhat compatible, as long as you put the finger that would press QWERTY's P position as the 19th element in the list. This can be done with ```fingerlist[18] = 10``` (where you replace 10 with the finger ID you want it to be) but it may be simple enough to just treat the 10 on the second row of the fingerlist as if it were on the top row.
+Note: QWERTY-shaped layouts are somewhat compatible, as long as you put the finger that would press QWERTY's P position as the 19th element in the list. This can be done with ```fingerlist[18] = 10``` (where you replace 10 with the finger ID you want it to be) but it may be simple enough to just treat the 10th (last) item on the second row of the fingerlist as if it were on the top row.
 
 # Motivation
 
